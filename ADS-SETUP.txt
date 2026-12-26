@@ -1,0 +1,8 @@
+AD NETWORK SETUP
+1. Do not paste advertising scripts until your site is live and the provider has approved/verified it.
+2. Replace the 'Advertisement space' placeholders only after approval.
+3. Paste the exact ad code supplied by Adsterra or Monetag into the chosen location.
+4. Do not click your own ads, buy fake traffic, use auto-refresh, or ask visitors to click ads.
+5. Do not run intrusive formats that interfere with file upload/download actions.
+6. Update Privacy Policy to disclose the ad provider and cookies/consent practices applicable to your visitors.
+7. For Monetag, check current domain eligibility rules; a free pages.dev subdomain may not qualify. You may need a paid custom domain.
